@@ -19,3 +19,16 @@ API REST desarrollada en Python con **FastAPI** y validación de datos mediante 
    ```bash
    git clone https://github.com/reyfernandomartin/api-facturacion.git
    cd api-facturacion
+   ```
+
+2. Crear el entorno virtual e instalar dependencias:
+   ```bash
+   uv sync
+   ```
+
+3. Levantar el servidor de desarrollo:
+   ```bash
+   uv run fastapi dev api.py
+   ```
+
+4. Abrir en el navegador `localhost:8000/docs` para probar los endpoints.
